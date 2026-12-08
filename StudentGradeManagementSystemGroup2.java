@@ -14,7 +14,7 @@ public class StudentGradeManagementSystemGroup2 {
 		System.out.println("Welcome to Student Grade Management System");
 		do {
 			printMenu();
-			choice = readInt("Enter your choice: ");
+			choice = nextInt("Enter your choice: ");
 			switch (choice)
 
 	}
