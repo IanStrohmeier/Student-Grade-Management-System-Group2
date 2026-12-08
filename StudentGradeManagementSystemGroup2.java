@@ -15,8 +15,30 @@ public class StudentGradeManagementSystemGroup2 {
 		do {
 			printMenu();
 			choice = nextInt("Enter your choice: ");
-			switch (choice)
-
+			switch (choice) {
+				case 1: 
+					addStudent();
+					break;
+				case 2: 
+					displayAll();
+					break;
+				case 3:
+					findGrade();
+					break;
+				case 4: 
+					classAverage();
+					break;
+				case 5:
+					highestAndLowest();
+					break;
+				case 6:
+					System.out.println("Goodbye");
+					break;
+				default:
+					System.out.println("Invalid choice. Please enter a number from 1 to 6.");
+			}
+			System.out.println();
+		} while (choice != 6);
 	}
 
 	static void printMenu()
