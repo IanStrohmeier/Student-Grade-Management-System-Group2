@@ -10,7 +10,12 @@ public class StudentGradeManagementSystemGroup2 {
 	
 	
 	public static void main(String[] args) {
-		
+		int choice;
+		System.out.println("Welcome to Student Grade Management System");
+		do {
+			printMenu();
+			choice = readInt("Enter your choice: ");
+			switch (choice)
 
 	}
 
