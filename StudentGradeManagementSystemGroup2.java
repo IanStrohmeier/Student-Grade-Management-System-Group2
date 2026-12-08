@@ -50,5 +50,31 @@ public class StudentGradeManagementSystemGroup2 {
 		System.out.println("5. Find Highest and Lowest Grades");
 		System.out.println("6. Exit");
 	}
-	
+	static int nextInt(String prompt) {
+		while (true) {
+			System.out.print(prompt);
+			String line = scanner.nextLine().trim();
+			try {
+				return Integer.parseInt(line);
+			}
+			catch (numberFormatException e) {
+				System.out.println("Invalid input! Please enter a whole number.");
+			}
+		}
+	}
+	static void addStudent() {
+		
+	}
+	static void displayAll() {
+		
+	}
+	static void findGrade() {
+		
+	}
+	static void classAverage() {
+		
+	} 
+	static void highestAndLowest() {
+		
+	}
 }
