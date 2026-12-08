@@ -43,7 +43,12 @@ public class StudentGradeManagementSystemGroup2 {
 
 	static void printMenu()
 	{
-		System.out.println("1. Add Student 
+		System.out.println("1. Add Student and Grade");
+		System.out.println("2. Display All Students and Grades");
+		System.out.println("3. Find a Student's Grade");
+		System.out.println("4. Claculate Class Average");
+		System.out.println("5. Find Highest and Lowest Grades");
+		System.out.println("6. Exit");
 	}
 	
 }
