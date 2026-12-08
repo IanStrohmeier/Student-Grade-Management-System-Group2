@@ -15,6 +15,7 @@ public class StudentGradeManagementSystemGroup2 {
 		do {
 			printMenu();
 			choice = nextInt("Enter your choice: ");
+			choice = input.nextInt();
 			switch (choice) {
 				case 1: 
 					addStudent();
@@ -49,18 +50,6 @@ public class StudentGradeManagementSystemGroup2 {
 		System.out.println("4. Claculate Class Average");
 		System.out.println("5. Find Highest and Lowest Grades");
 		System.out.println("6. Exit");
-	}
-	static int nextInt(String prompt) {
-		while (true) {
-			System.out.print(prompt);
-			String line = scanner.nextLine().trim();
-			try {
-				return Integer.parseInt(line);
-			}
-			catch (numberFormatException e) {
-				System.out.println("Invalid input! Please enter a whole number.");
-			}
-		}
 	}
 	static void addStudent() {
 		
