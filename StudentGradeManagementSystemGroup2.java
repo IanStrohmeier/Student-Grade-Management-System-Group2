@@ -1,9 +1,15 @@
 package CS155;
 
-public class StudentGradeManagementSystemGroup2 {
+import java.util.Scanner;
 
+public class StudentGradeManagementSystemGroup2 {
+	
+	private static final int maxStudents = 50;
+	private  static String[] names = new String[maxStudents];
+	
+	
 	public static void main(String[] args) {
-		// TODO Auto-generated method stub
+		
 
 	}
 
