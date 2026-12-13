@@ -17,8 +17,8 @@ This project is a simple program that allows you to store and manage up to 50 st
 
 # Compliation and Execution
 1. Clone the Repository:
-git clone https://github.com/IanStrohmeier/Student-Grade-Management-System-Group2.git
-cd Student-Grade-Management-System-Group2
+\ngit clone https://github.com/IanStrohmeier/Student-Grade-Management-System-Group2.git
+\ncd Student-Grade-Management-System-Group2
 
 2. Compile:
 javac StudentGradeManagementSystemGroup2.java
