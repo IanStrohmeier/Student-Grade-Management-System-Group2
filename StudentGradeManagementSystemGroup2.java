@@ -86,7 +86,19 @@ public class StudentGradeManagementSystemGroup2 {
 		
 	}
 	static void displayAll() {
-		
+		// edge case, if there are no students say so.
+		if (numOfStudents == 0)
+		{
+			System.out.println("There are no students in database yet.");
+			return;
+		}
+		//Header
+		System.out.println("List of Students and Grades: ");
+		//loop that runs through the arrays and prints all indexes.
+		for ( int i = 0; i < numOfStudents; i++)
+		{
+			System.out.println( names[i] + (" - ") + grades[i]);
+		}		
 	}
 	static void findGrade() {
 		if (numOfStudents == 0) {
