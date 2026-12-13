@@ -21,5 +21,6 @@ git clone https://github.com/IanStrohmeier/Student-Grade-Management-System-Group
 cd Student-Grade-Management-System-Group2  
 2. Compile:  
 javac StudentGradeManagementSystemGroup2.java  
+
 3.Run:  
 java StudentGradeManagementSystemGroup2  
