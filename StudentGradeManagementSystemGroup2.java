@@ -42,7 +42,7 @@ public class StudentGradeManagementSystemGroup2 {
 		} while (choice != 6);
 	}
 
-	static void printMenu()
+	public static void printMenu()
 	{
 		System.out.println("1. Add Student and Grade");
 		System.out.println("2. Display All Students and Grades");
@@ -51,7 +51,7 @@ public class StudentGradeManagementSystemGroup2 {
 		System.out.println("5. Find Highest and Lowest Grades");
 		System.out.println("6. Exit");
 	}
-	static void addStudent() {
+	public static void addStudent() {
 		//doesn't let you add another student if the student array is full.
 		if ( numOfStudents == maxStudents)
 		{
@@ -85,7 +85,7 @@ public class StudentGradeManagementSystemGroup2 {
 		numOfStudents++;
 		
 	}
-	static void displayAll() {
+	public static void displayAll() {
 		// edge case, if there are no students say so.
 		if (numOfStudents == 0)
 		{
@@ -100,7 +100,7 @@ public class StudentGradeManagementSystemGroup2 {
 			System.out.println( names[i] + (" - ") + grades[i]);
 		}		
 	}
-	static void findGrade() {
+	public static void findGrade() {
 		if (numOfStudents == 0) {
 			System.out.println("No students in the system.");
 			return;
@@ -118,7 +118,7 @@ public class StudentGradeManagementSystemGroup2 {
 		if (!found) {
 			System.out.println("Student not found.");
 	}
-	static void classAverage() {
+	public static void classAverage() {
 		if (numOfStudents == 0) {
 			System.out.println("No students in the system.");
 			return;
@@ -131,7 +131,7 @@ public class StudentGradeManagementSystemGroup2 {
 		System.out.printf("Class Average: %.2f\n", average);
 		
 	} 
-	static void highestAndLowest() {
+	public static void highestAndLowest() {
 		
 	}
 }
