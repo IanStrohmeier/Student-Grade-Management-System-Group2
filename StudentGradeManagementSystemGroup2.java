@@ -132,6 +132,25 @@ public class StudentGradeManagementSystemGroup2 {
 		
 	} 
 	public static void highestAndLowest() {
-		
-	}
+
+        if (numOfStudents == 0) {
+            System.out.println("No students in the system.");
+            return;
+        }
+        int highestIndex = 0;
+        int lowestIndex = 0;
+
+        for (int i = 1; i < numOfStudents; i++) {
+            if (grades[i] > grades[highestIndex]) {
+                highestIndex = i;
+            }
+            if (grades[i] < grades[lowestIndex]) {
+                lowestIndex = i;
+            }
+        }
+        System.out.println("Highest Grade: " +
+                names[highestIndex] + " - " + grades[highestIndex]);
+        System.out.println("Lowest Grade: " +
+                names[lowestIndex] + " - " + grades[lowestIndex]);
+    }
 }
