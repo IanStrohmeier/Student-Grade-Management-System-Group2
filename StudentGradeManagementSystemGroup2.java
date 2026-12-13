@@ -68,16 +68,18 @@ public class StudentGradeManagementSystemGroup2 {
 			System.out.println("Name cannot be empty.");
 			return;
 		}
-		
+		//get the grade
 		System.out.println("Enter student grade: ");
 		int grade = input.nextInt();
 
+		// if it isn't within the 0 - 100 limit, reject it.
 		if (grade < 0 || grade > 100)
 		{
 			System.out.println("Please enter a value between 0 and 100");
 			return;
 		}
 
+		//if everything gets through, save it to the current index num and increase count by 1.
 		names[numOfStudents] = name;
 		grades[numOfStudents] = grade;
 		numOfStudents++;
