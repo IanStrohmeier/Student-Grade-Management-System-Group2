@@ -2,7 +2,7 @@
 
 Group members:\
 Ian Strohmeier\
-Thomas Joshlyn\
+Thomas Joslyn\
 Jajuan Robinson
 
 # Project Description
