@@ -7,7 +7,7 @@ public class StudentGradeManagementSystemGroup2 {
 	private static final int maxStudents = 50;
 	private  static String[] names = new String[maxStudents];
 	private static int[] grades = new int[maxStudents];
-	
+	private static int numOfStudents = 0;
 	
 	public static void main(String[] args) {
 		int choice;
@@ -52,6 +52,35 @@ public class StudentGradeManagementSystemGroup2 {
 		System.out.println("6. Exit");
 	}
 	static void addStudent() {
+		//doesn't let you add another student if the student array is full.
+		if ( numOfStudents == maxStudents)
+		{
+			System.out.println("Class is full");
+			return;
+		}
+		//get name
+		System.out.println("Enter student name: ");
+		String name = input.nextLine().trim();
+
+		//this makes it so the name cannot be empty.
+		if (name.isEmpty())
+		{
+			System.out.println("Name cannot be empty.");
+			return;
+		}
+		
+		System.out.println("Enter student grade: ");
+		int grade = input.nextInt();
+
+		if (grade < 0 || grade > 100)
+		{
+			System.out.println("Please enter a value between 0 and 100");
+			return;
+		}
+
+		names[numOfStudents] = name;
+		grades[numOfStudents] = grade;
+		numOfStudents++;
 		
 	}
 	static void displayAll() {
