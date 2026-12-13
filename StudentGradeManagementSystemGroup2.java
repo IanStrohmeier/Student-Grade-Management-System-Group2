@@ -89,9 +89,34 @@ public class StudentGradeManagementSystemGroup2 {
 		
 	}
 	static void findGrade() {
-		
+		if (numOfStudents == 0) {
+			System.out.println("No students in the system.");
+			return;
+		}
+		System.out.print("Enter student name to search: ");
+		String searchName = input.nextLine().trim();
+		boolean found = false;
+		for (int i = 0; i < numOfStudents; i++) {
+			if (names[i].equalsIgnoreCase(searchName)) {
+				System.out.println(names[i] + "'s grade is: " + grades[i]);
+				found = true;
+				break;
+			}
+		}
+		if (!found) {
+			System.out.println("Student not found.");
 	}
 	static void classAverage() {
+		if (numOfStudents == 0) {
+			System.out.println("No students in the system.");
+			return;
+		}
+		int sum = 0;
+		for (int i = 0; i < numOfStudents; i++) {
+			sum += grades[i];
+		}
+		double average = (double) sum / numOfStudents;
+		System.out.printf("Class Average: %.2f\n", average);
 		
 	} 
 	static void highestAndLowest() {
