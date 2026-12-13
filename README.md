@@ -23,5 +23,5 @@ cd Student-Grade-Management-System-Group2
 2. Compile:  
 javac StudentGradeManagementSystemGroup2.java  
 
-3.Run:  
+  3.Run:  
 java StudentGradeManagementSystemGroup2  
