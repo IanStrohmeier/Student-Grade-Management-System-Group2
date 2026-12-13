@@ -3,7 +3,7 @@
 Group members:\
 Ian Strohmeier\
 Thomas Joshlyn\
-Jajuan Robinson\
+Jajuan Robinson
 
 # Project Description
 This project is a simple program that allows you to store and manage up to 50 students and their respective grades from a console line. Student names and grades are stored within simple one dimensional arrays where the same index used in both arrays would represent a student.
@@ -17,11 +17,11 @@ This project is a simple program that allows you to store and manage up to 50 st
 
 # Compliation and Execution
 1. Clone the Repository:
-git clone https://github.com/IanStrohmeier/Student-Grade-Management-System-Group2.git
-cd Student-Grade-Management-System-Group2
+git clone https://github.com/IanStrohmeier/Student-Grade-Management-System-Group2.git  
+cd Student-Grade-Management-System-Group2  
 
 2. Compile:
-javac StudentGradeManagementSystemGroup2.java\
+javac StudentGradeManagementSystemGroup2.java  
 
 3.Run:
-java StudentGradeManagementSystemGroup2\
+java StudentGradeManagementSystemGroup2  
