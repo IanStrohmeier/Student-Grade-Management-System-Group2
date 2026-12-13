@@ -20,8 +20,8 @@ This project is a simple program that allows you to store and manage up to 50 st
 git clone https://github.com/IanStrohmeier/Student-Grade-Management-System-Group2.git  
 cd Student-Grade-Management-System-Group2  
 
-2. Compile:
+2. Compile:  
 javac StudentGradeManagementSystemGroup2.java  
 
-3.Run:
+3.Run:  
 java StudentGradeManagementSystemGroup2  
