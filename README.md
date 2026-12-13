@@ -15,7 +15,7 @@ This project is a simple program that allows you to store and manage up to 50 st
 4. Calculate Class Average: averages all stored grades\
 5. Find Highest and Lowest Grades: locates and displays the students with the highest and lowest grades\
 
-# Compliation and Execution
+# Compliation and Execution (bash)  
 1. Clone the Repository:  
 git clone https://github.com/IanStrohmeier/Student-Grade-Management-System-Group2.git  
 cd Student-Grade-Management-System-Group2  
