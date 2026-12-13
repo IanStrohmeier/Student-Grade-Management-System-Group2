@@ -8,14 +8,16 @@ public class StudentGradeManagementSystemGroup2 {
 	private  static String[] names = new String[maxStudents];
 	private static int[] grades = new int[maxStudents];
 	private static int numOfStudents = 0;
+	static Scanner input = new Scanner(System.in);
 	
 	public static void main(String[] args) {
 		int choice;
 		System.out.println("Welcome to Student Grade Management System");
 		do {
 			printMenu();
-			choice = nextInt("Enter your choice: ");
+			System.out.print("Enter your choice: ");
 			choice = input.nextInt();
+			input.nextLine();
 			switch (choice) {
 				case 1: 
 					addStudent();
@@ -47,7 +49,7 @@ public class StudentGradeManagementSystemGroup2 {
 		System.out.println("1. Add Student and Grade");
 		System.out.println("2. Display All Students and Grades");
 		System.out.println("3. Find a Student's Grade");
-		System.out.println("4. Claculate Class Average");
+		System.out.println("4. Calculate Class Average");
 		System.out.println("5. Find Highest and Lowest Grades");
 		System.out.println("6. Exit");
 	}
@@ -71,6 +73,7 @@ public class StudentGradeManagementSystemGroup2 {
 		//get the grade
 		System.out.println("Enter student grade: ");
 		int grade = input.nextInt();
+		input.nextLine();
 
 		// if it isn't within the 0 - 100 limit, reject it.
 		if (grade < 0 || grade > 100)
@@ -117,7 +120,7 @@ public class StudentGradeManagementSystemGroup2 {
 		}
 		if (!found) {
 			System.out.println("Student not found.");
-	}
+	}}
 	public static void classAverage() {
 		if (numOfStudents == 0) {
 			System.out.println("No students in the system.");
