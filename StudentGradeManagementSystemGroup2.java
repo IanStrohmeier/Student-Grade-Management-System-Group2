@@ -1,4 +1,3 @@
-package CS155;
 
 import java.util.Scanner;
 
